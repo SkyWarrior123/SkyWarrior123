@@ -1,5 +1,5 @@
 - 👋 Hi, I’m Sahbaaz Ansari
-- 👀 I'm a Software Cybersecuity Enthusiast
+- 👀 I'm a Software Cybersecuity and Privacy Researcher
 - 🌱 I’m am a Full Stack Ethereum Developer and Blockchain Enthusiast, ZKP, AI and Cybersecurity Research Enthusiast .
 - 💞️ I’m looking to collaborate on with great personalities
 - 📫 How to reach me sahbaazansari07@gmail.com
